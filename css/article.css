@@ -438,9 +438,26 @@ h1 {
   object-fit: cover;
   border: 0;
 }
+.creative-placeholder {
+  display: grid;
+  min-height: 300px;
+  margin-top: 24px;
+  padding: 2rem;
+  place-items: center;
+  border: 1px dashed var(--rule);
+  border-radius: 18px;
+  background: var(--bg-alt);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  text-align: center;
+}
 @media (max-width: 700px) {
   .article-page--creative .article-image img,
   .article-video iframe {
     min-height: 260px;
+  }
+  .creative-placeholder {
+    min-height: 220px;
   }
 }

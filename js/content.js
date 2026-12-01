@@ -457,7 +457,7 @@ window.siteContent = {
       {
         slug: "research-poster",
         title: "Meat Your Match",
-        meta: "Academic poster",
+        meta: "Poster",
         tags: ["Documentary", "Travel", "Visual storytelling"],
         summary:
           "A travel-film project that turned landscape and reflection into a narrative about movement, belonging, and the textures of place.",
@@ -478,7 +478,7 @@ window.siteContent = {
       {
         slug: "travel-video",
         title: "Travel Video",
-        meta: "Multimedia · Ongoing",
+        meta: "Video",
         tags: ["Storytelling", "Research communication", "Multimedia"],
         summary:
           "Turning dense academic ideas into visual narratives, short-form scripts, and presentation assets that make insight accessible.",
@@ -494,6 +494,48 @@ window.siteContent = {
         link: {
           href: "creative-space/travel-video.html",
           label: "Collaborate",
+        },
+      },
+      {
+        slug: "poster-placeholder",
+        title: "Poster placeholder",
+        meta: "Poster",
+        summary: "A space for a future poster or other print-led creative project.",
+        media: {
+          type: "poster",
+          label: "Add poster artwork",
+        },
+        link: {
+          href: "creative-space/poster-placeholder.html",
+          label: "Open placeholder",
+        },
+      },
+      {
+        slug: "youtube-placeholder",
+        title: "YouTube placeholder",
+        meta: "YouTube video",
+        summary: "A space for a future YouTube embed or video project.",
+        media: {
+          type: "video",
+          label: "Add a YouTube video",
+        },
+        link: {
+          href: "creative-space/youtube-placeholder.html",
+          label: "Open placeholder",
+        },
+      },
+      {
+        slug: "pdf-image-placeholder",
+        title: "PDF & image placeholder",
+        meta: "PDF / Image",
+        summary: "A space for a future PDF, image, or visual explainer.",
+        media: {
+          type: "document",
+          label: "Add a PDF or image",
+        },
+        link: {
+          href: "creative-space/pdf-image-placeholder.html",
+          label: "Open placeholder",
         },
       },
     ],
