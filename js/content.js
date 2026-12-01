@@ -455,18 +455,17 @@ window.siteContent = {
       "Storytelling, media, and visual experiments that translate research into something people can feel, remember, and talk about.",
     items: [
       {
-        slug: "research-poster",
+        slug: "meat-your-match",
         title: "Meat Your Match",
-        meta: "Poster",
-        summary:
-          "A travel-film project that turned landscape and reflection into a narrative about movement, belonging, and the textures of place.",
+        meta: "Integrative Research Poster Project",
+        summary: "A poster presenting research on microfluidic technologies for cultivated meat production.",
         media: {
           type: "image",
           src: "assets/images/B90-Poster.png",
-          alt: "Meat Your Match academic poster",
+          alt: "Meat Your Match integrative research poster",
         },
         link: {
-          href: "creative-space/research-poster.html",
+          href: "creative-space/meat-your-match.html",
           label: "View the poster",
         },
       },
