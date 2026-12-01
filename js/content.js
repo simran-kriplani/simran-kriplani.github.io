@@ -552,10 +552,6 @@ window.siteContent = {
           paragraphs: [
             {
               text: "Synthesized 220+ articles on consumer judgment and brand anthropomorphism, and co-authored a research manuscript and grant proposal.",
-              link: {
-                href: "#case-studies:brand-anthropomorphism",
-                label: "Read the full case study",
-              },
             },
           ],
         },
@@ -631,10 +627,6 @@ window.siteContent = {
           paragraphs: [
             {
               text: "Led a communications team applying behavioural principles to make neuroscience accessible to a broad student audience.",
-              link: {
-                href: "#case-studies:campus-leadership",
-                label: "Read the full case study",
-              },
             },
           ],
         },
