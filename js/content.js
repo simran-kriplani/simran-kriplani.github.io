@@ -475,8 +475,8 @@ window.siteContent = {
         meta: "Travel Video",
         summary: "A Travel Video through the Ma Moosh Ka Win Valley Trail",
         media: {
-          type: "video",
-          src: "https://www.youtube.com/embed/P5Srb0uVHbI?si=K1Gme0TCwovMWCsj",
+          type: "image",
+          src: "assets/images/travel.png",
           alt: "Travel video",
         },
         link: {
@@ -513,16 +513,16 @@ window.siteContent = {
         },
       },
       {
-        slug: "pdf-image-placeholder",
-        title: "PDF & image placeholder",
-        meta: "PDF / Image",
-        summary: "A space for a future PDF, image, or visual explainer.",
+        slug: "storybook",
+        title: "Arlo & the Sea Monster",
+        meta: "Children's story",
+        summary: "A children's story about a little otter and a sea monster, blending humour, wordplay, and environmental science.",
         media: {
           type: "document",
           label: "Add a PDF or image",
         },
         link: {
-          href: "creative-space/sea-otter.html",
+          href: "creative-space/storybook.html",
           label: "Open placeholder",
         },
       },
