@@ -102,6 +102,14 @@ function initializeViewer(viewer, pdfjsLib) {
     .getDocument(pdfSrc)
     .promise.then((loadedDocument) => {
       document = loadedDocument;
+      return document.getPage(1);
+    })
+    .then((firstPage) => {
+      const firstPageViewport = firstPage.getViewport({ scale: 1 });
+      viewer.style.setProperty(
+        "--pdf-aspect-ratio",
+        `${firstPageViewport.width} / ${firstPageViewport.height}`,
+      );
       return renderPage(currentPage);
     })
     .catch((error) => {
