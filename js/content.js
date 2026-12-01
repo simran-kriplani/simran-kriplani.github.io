@@ -485,27 +485,13 @@ window.siteContent = {
         },
       },
       {
-        slug: "poster-placeholder",
-        title: "Poster placeholder",
-        meta: "Poster",
-        summary: "A space for a future poster or other print-led creative project.",
-        media: {
-          type: "poster",
-          label: "Add poster artwork",
-        },
-        link: {
-          href: "creative-space/poster-placeholder.html",
-          label: "Open placeholder",
-        },
-      },
-      {
         slug: "viral-masterminds",
         title: "Viral Masterminds",
         meta: "Multimedia documentary",
         summary: "The effects of a viral infection on host metabolism and energy diversion.",
         media: {
           type: "image",
-          src: "assets/images/viral-masterminds.png",
+          src: "assets/images/viral.png",
           alt: "Viral Masterminds multimedia documentary",
         },
         link: {
@@ -519,8 +505,9 @@ window.siteContent = {
         meta: "Children's story",
         summary: "A children's story about a little otter and a sea monster, blending humour, wordplay, and environmental science.",
         media: {
-          type: "document",
-          label: "Add a PDF or image",
+          type: "image",
+          src: "assets/images/storybook.png",
+          alt: "Arlo & the Sea Monster children's book",
         },
         link: {
           href: "creative-space/storybook.html",
