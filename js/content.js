@@ -400,16 +400,16 @@ window.siteContent = {
         },
       },
             {
-        slug: "blog4-test",
-        title: "Blog 4 Test",
+        slug: "money",
+        title: "We Made Money. Money Made Us.",
         meta: "Field notes · 2026",
-        image: "assets/images/coffee-cup.png",
+        image: "assets/images/money.png",
         summary:
           "What a pricing decision looks like when you start from how people actually compare options instead of how theory assumes they should.",
         body: [
         ],
         link: {
-          href: "blog-posts/blog4-test.html",
+          href: "blog-posts/money.html",
           label: "Dive in",
         },
       },
