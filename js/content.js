@@ -550,9 +550,7 @@ window.siteContent = {
           meta: "Sept 2025 - May 2026",
           org: "University of Toronto · Supervised by Dr. Pankaj Aggarwal",
           paragraphs: [
-            {
-              text: "Synthesized 220+ articles on consumer judgment and brand anthropomorphism, and co-authored a research manuscript and grant proposal.",
-            },
+            "Synthesized 220+ articles on consumer judgment and brand anthropomorphism, and co-authored a research manuscript and grant proposal.",
           ],
         },
         {
@@ -625,9 +623,7 @@ window.siteContent = {
           meta: "Sept 2023 - May 2026",
           org: "University of Toronto",
           paragraphs: [
-            {
-              text: "Led a communications team applying behavioural principles to make neuroscience accessible to a broad student audience.",
-            },
+            "Led a communications team applying behavioural principles to make neuroscience accessible to a broad student audience.",
           ],
         },
         {
