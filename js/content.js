@@ -496,7 +496,7 @@ window.siteContent = {
         },
         link: {
           href: "creative-space/viral-masterminds.html",
-          label: "Open placeholder",
+          label: "See Video",
         },
       },
       {
