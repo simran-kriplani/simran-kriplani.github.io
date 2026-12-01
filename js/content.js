@@ -458,13 +458,8 @@ window.siteContent = {
         slug: "research-poster",
         title: "Meat Your Match",
         meta: "Poster",
-        tags: ["Documentary", "Travel", "Visual storytelling"],
         summary:
           "A travel-film project that turned landscape and reflection into a narrative about movement, belonging, and the textures of place.",
-        body: [
-          "This short documentary explored how movement, landscape, and memory can become part of the same story. I focused on creating a visual narrative that felt reflective rather than purely informational, using sound, pacing, and place-based imagery to evoke atmosphere as much as information.",
-          "The goal was to show that documentary storytelling can be both intimate and expansive: a single journey can carry questions about belonging, transition, and the emotional texture of place.",
-        ],
         media: {
           type: "image",
           src: "assets/images/B90-Poster.png",
@@ -479,13 +474,8 @@ window.siteContent = {
         slug: "travel-video",
         title: "Travel Video",
         meta: "Video",
-        tags: ["Storytelling", "Research communication", "Multimedia"],
         summary:
           "Turning dense academic ideas into visual narratives, short-form scripts, and presentation assets that make insight accessible.",
-        body: [
-          "This work focuses on translating complex academic ideas into format that feels humane, memorable, and understandable to a broader audience. The aim is not to flatten the material, but to make it legible without losing the emotional or intellectual nuance behind it.",
-          "Whether the medium is a short script, visual explanation, or presentation asset, the priority is the same: turn insight into a narrative that helps people feel and understand the argument at the same time.",
-        ],
         media: {
           type: "video",
           src: "https://www.youtube.com/embed/P5Srb0uVHbI?si=K1Gme0TCwovMWCsj",

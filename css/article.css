@@ -421,7 +421,8 @@ h1 {
   background: rgba(85, 97, 63, 0.16);
 }
 .article-page--creative .article-image,
-.article-video {
+.article-video,
+.article-pdf {
   width: 100%;
   margin-top: 24px;
   border-radius: 18px;
@@ -437,6 +438,68 @@ h1 {
   max-height: 72vh;
   object-fit: cover;
   border: 0;
+}
+.article-pdf[data-pdf-viewer] {
+  position: relative;
+  display: grid;
+  height: min(80vh, 900px);
+  min-height: 500px;
+  place-items: center;
+}
+.article-pdf-page {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+}
+.article-pdf-page canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+.article-pdf-nav {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-alt);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.article-pdf-nav--previous {
+  left: 16px;
+}
+.article-pdf-nav--next {
+  right: 16px;
+}
+.article-pdf-nav:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.article-pdf-nav:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
+.article-pdf-status {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-alt);
+  color: var(--ink);
+  font-size: 0.85rem;
 }
 .creative-placeholder {
   display: grid;
@@ -456,6 +519,16 @@ h1 {
   .article-page--creative .article-image img,
   .article-video iframe {
     min-height: 260px;
+  }
+  .article-pdf[data-pdf-viewer] {
+    height: 70vh;
+    min-height: 420px;
+  }
+  .article-pdf-nav--previous {
+    left: 8px;
+  }
+  .article-pdf-nav--next {
+    right: 8px;
   }
   .creative-placeholder {
     min-height: 220px;

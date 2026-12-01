@@ -21,16 +21,41 @@
       <article class="article">
         <header class="article-header">
           <div class="article-intro">
-            <span class="eyebrow">Creative work · Placeholder</span>
+            <span class="eyebrow">Creative work</span>
             <h1>PDF &amp; image placeholder</h1>
-            <p class="subtitle">A space for a future PDF, image, or visual explainer.</p>
+            <p class="subtitle">Children's story</p>
+            <div class="tag-list" aria-label="Tags for this project">
+              <a class="tag" href="../index.html#creative-space">Children's literature</a>
+              <a class="tag" href="../index.html#creative-space">Storytelling</a>
+              <a class="tag" href="../index.html#creative-space">Advocacy</a>
+            </div>
           </div>
         </header>
-        <div class="creative-placeholder" role="note">
-          <span>PDF or image will go here</span>
+
+        <div class="article-body">
+          <p>Describe the story, its intended audience, and the context behind the work.</p>
+        </div>
+
+        <div
+          class="article-pdf"
+          data-pdf-viewer
+          data-pdf-src="../assets/Creative/sea-otter.pdf"
+          aria-label="Children's story"
+        >
+          <div class="article-pdf-page">
+            <canvas role="img" aria-label="Loading page 1"></canvas>
+          </div>
+          <button class="article-pdf-nav article-pdf-nav--previous" type="button" aria-label="Previous page" disabled>
+            ←
+          </button>
+          <button class="article-pdf-nav article-pdf-nav--next" type="button" aria-label="Next page" disabled>
+            →
+          </button>
+          <p class="article-pdf-status" role="status" aria-live="polite">Loading story…</p>
         </div>
       </article>
     </main>
     <script src="../js/article.js?v=dev"></script>
+    <script type="module" src="../js/creative-pdf-viewer.js?v=dev"></script>
   </body>
 </html>
