@@ -435,6 +435,17 @@ window.siteContent = {
           label: "Read more",
         },
       },
+            {
+        slug: "financial-literacy",
+        title: "Knowing Better Doesn't Mean Doing Better",
+        meta: "How our beliefs, motivations and experiences shape the way we manage money.",
+        summary:
+          "A reminder that cognition is not just about facts; it is also about the emotional comfort of the pattern.",
+        link: {
+          href: "from-the-notebook/financial-literacy.html",
+          label: "Read more",
+        },
+      },
     ],
   },
 
