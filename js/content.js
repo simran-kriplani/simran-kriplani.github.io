@@ -524,7 +524,7 @@ window.siteContent = {
           label: "Add a PDF or image",
         },
         link: {
-          href: "creative-space/pdf-image-placeholder.html",
+          href: "creative-space/sea-otter.html",
           label: "Open placeholder",
         },
       },
