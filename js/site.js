@@ -476,6 +476,9 @@
       if (item.media) {
         var media = el("span", "feature-media feature-media--" + item.media.type);
         media.setAttribute("aria-hidden", "true");
+        if (item.media.aspectRatio) {
+          media.style.aspectRatio = item.media.aspectRatio;
+        }
         if (item.media.type === "image" && item.media.src) {
           var image = el("img");
           image.src = item.media.src;

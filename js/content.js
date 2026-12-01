@@ -463,6 +463,7 @@ window.siteContent = {
           type: "image",
           src: "assets/images/B90-Poster.png",
           alt: "Meat Your Match integrative research poster",
+          aspectRatio: "7 / 5",
         },
         link: {
           href: "creative-space/meat-your-match.html",
@@ -478,6 +479,7 @@ window.siteContent = {
           type: "image",
           src: "assets/images/travel.png",
           alt: "Travel video",
+          aspectRatio: "16 / 9",
         },
         link: {
           href: "creative-space/travel-video.html",
@@ -493,6 +495,7 @@ window.siteContent = {
           type: "image",
           src: "assets/images/viral.png",
           alt: "Viral Masterminds multimedia documentary",
+          aspectRatio: "16 / 9",
         },
         link: {
           href: "creative-space/viral-masterminds.html",
@@ -508,6 +511,7 @@ window.siteContent = {
           type: "image",
           src: "assets/images/storybook.png",
           alt: "Arlo & the Sea Monster children's book",
+          aspectRatio: "1 / 1",
         },
         link: {
           href: "creative-space/storybook.html",

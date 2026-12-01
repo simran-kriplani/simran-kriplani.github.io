@@ -1084,9 +1084,10 @@ details[open] .case-toggle::before {
 
 /* ---------- Creative space ---------- */
 .feature-list {
-  columns: 3 240px;
+  column-count: 2;
   column-gap: 1.4rem;
-  margin-top: 1.5rem;
+  max-width: 1200px;
+  margin: 1.5rem auto 0;
 }
 .feature-item {
   display: inline-block;
@@ -1116,6 +1117,11 @@ details[open] .case-toggle::before {
   outline: 2px solid var(--olive);
   outline-offset: 3px;
 }
+@media (max-width: 640px) {
+  .feature-list {
+    column-count: 1;
+  }
+}
 .feature-media {
   position: relative;
   display: flex;
@@ -1138,7 +1144,6 @@ details[open] .case-toggle::before {
   display: block;
   width: 100%;
   height: 100%;
-  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 .feature-media--poster {
