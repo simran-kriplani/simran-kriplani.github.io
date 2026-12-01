@@ -471,10 +471,9 @@ window.siteContent = {
       },
       {
         slug: "travel-video",
-        title: "Travel Video",
-        meta: "Video",
-        summary:
-          "Turning dense academic ideas into visual narratives, short-form scripts, and presentation assets that make insight accessible.",
+        title: "From City to Sanctuary",
+        meta: "Travel Video",
+        summary: "A Travel Video through the Ma Moosh Ka Win Valley Trail",
         media: {
           type: "video",
           src: "https://www.youtube.com/embed/P5Srb0uVHbI?si=K1Gme0TCwovMWCsj",
