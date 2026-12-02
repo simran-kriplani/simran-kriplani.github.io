@@ -499,54 +499,53 @@
 
   /* ---------- About ---------- */
 
-  function renderEntry(parent, entry) {
-    var article = el("div", "about-entry");
-    var heading = el("div", "entry-head");
-    heading.appendChild(el("span", null, entry.title));
-    if (entry.meta) heading.appendChild(el("span", "entry-meta", entry.meta));
-    article.appendChild(heading);
-    if (entry.org) article.appendChild(el("div", "entry-org", entry.org));
-
-    (entry.paragraphs || []).forEach(function (paragraph) {
-      var p = el("p");
-      if (typeof paragraph === "string") {
-        p.textContent = paragraph;
-      } else {
-        p.appendChild(document.createTextNode(paragraph.text + " "));
-        p.appendChild(link(paragraph.link));
-        p.appendChild(document.createTextNode("."));
-      }
-      article.appendChild(p);
-    });
-
-    if (entry.coursework) {
-      article.appendChild(el("p", "coursework", entry.coursework));
-    }
-    parent.appendChild(article);
-  }
-
   function renderAbout() {
     var about = content.about;
     setText("about-title", about.title);
-    setText("about-bio", about.bio);
-
-    [
-      ["about-education", about.education],
-      ["about-experience", about.experience],
-      ["about-leadership", about.leadership],
-    ].forEach(function (group) {
-      var section = byId(group[0]);
-      section.appendChild(el("h2", null, group[1].heading));
-      group[1].entries.forEach(function (entry) {
-        renderEntry(section, entry);
-      });
+    about.bio.forEach(function (paragraph) {
+      byId("about-bio").appendChild(el("p", null, paragraph));
     });
+
+    setText("about-foundation-heading", about.foundation.heading);
+    setText("about-foundation-intro", about.foundation.intro);
+    var credentials = byId("about-credentials");
+    about.foundation.credentials.forEach(function (credential) {
+      var item = el("div", "credential");
+      item.appendChild(el("span", "credential-label", credential.label));
+      item.appendChild(el("strong", null, credential.value));
+      item.appendChild(el("span", "credential-detail", credential.detail));
+      credentials.appendChild(item);
+    });
+
+    var experience = about.experience;
+    var experienceSection = byId("about-experience");
+    experienceSection.appendChild(el("h2", null, experience.heading));
+    experienceSection.appendChild(
+      el("p", "about-section-intro", experience.intro),
+    );
+    var timeline = el("div", "about-timeline");
+    experience.chapters.forEach(function (chapter) {
+      var article = el("article", "journey-item");
+      article.appendChild(el("span", "journey-number", chapter.number));
+      var body = el("div", "journey-body");
+      body.appendChild(el("p", "journey-label", chapter.label));
+      body.appendChild(el("h3", null, chapter.title));
+      body.appendChild(el("p", "journey-role", chapter.role));
+      body.appendChild(el("p", "journey-description", chapter.description));
+      var themes = el("div", "journey-themes");
+      appendTags(themes, chapter.themes);
+      body.appendChild(themes);
+      article.appendChild(body);
+      timeline.appendChild(article);
+    });
+    experienceSection.appendChild(timeline);
 
     var skills = about.skills;
     setText("about-skills-heading", skills.heading);
+    setText("about-skills-intro", skills.intro);
     var grid = byId("skills-full-grid");
     skills.categories.forEach(function (category) {
-      var column = el("div");
+      var column = el("article", "capability");
       column.appendChild(el("h3", null, category.name));
       var tags = el("div");
       appendTags(tags, category.tags);
@@ -554,10 +553,15 @@
       grid.appendChild(column);
     });
 
-    var interests = el("p", "interests");
-    interests.appendChild(el("strong", null, "Areas of interest: "));
-    interests.appendChild(document.createTextNode(skills.interests));
-    byId("about-skills").appendChild(interests);
+    setText("about-curiosity-heading", about.curiosity.heading);
+    setText("about-curiosity-intro", about.curiosity.intro);
+    var curiosityGrid = byId("about-curiosity-grid");
+    about.curiosity.topics.forEach(function (topic) {
+      var card = el("article", "curiosity-card");
+      card.appendChild(el("h3", null, topic.name));
+      card.appendChild(el("p", null, topic.question));
+      curiosityGrid.appendChild(card);
+    });
   }
 
   /* ---------- Contact and footer ---------- */
@@ -832,8 +836,10 @@
       ".blog-carousel",
       ".feature-item",
       ".about-intro",
-      ".about-entry",
-      ".skills-full-grid > div",
+      ".credential",
+      ".journey-item",
+      ".capability",
+      ".curiosity-card",
       ".contact-lede",
       ".contact-list li",
     ];

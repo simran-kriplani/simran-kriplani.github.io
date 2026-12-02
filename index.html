@@ -33,7 +33,7 @@
     />
     <link rel="stylesheet" href="css/theme.css?v=dev" />
     <link rel="stylesheet" href="css/theme-dark.css?v=dev" />
-    <link rel="stylesheet" href="css/site.css?v=creative-space-masonry" />
+    <link rel="stylesheet" href="css/site.css?v=about-portfolio" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -281,8 +281,12 @@
 
       <!-- ===================== ABOUT ===================== -->
       <section data-page="about" id="about">
-        <h1 id="about-title"></h1>
         <div class="about-intro">
+          <div class="about-intro-copy">
+            <p class="about-eyebrow">A little about how I think</p>
+            <h1 id="about-title"></h1>
+            <div class="bio" id="about-bio"></div>
+          </div>
           <div class="headshot">
             <img
               src="assets/images/headshot.png"
@@ -291,15 +295,23 @@
               decoding="async"
             />
           </div>
-          <p class="bio" id="about-bio"></p>
         </div>
-        <div class="section-block rule-top" id="about-education"></div>
+        <div class="section-block rule-top" id="about-foundation">
+          <h2 id="about-foundation-heading"></h2>
+          <p class="about-section-intro" id="about-foundation-intro"></p>
+          <div class="credentials-strip" id="about-credentials"></div>
+        </div>
         <div class="section-block rule-top" id="about-experience"></div>
         <div class="section-block rule-top" id="about-skills">
           <h2 id="about-skills-heading"></h2>
+          <p class="about-section-intro" id="about-skills-intro"></p>
           <div class="skills-full-grid" id="skills-full-grid"></div>
         </div>
-        <div class="section-block rule-top" id="about-leadership"></div>
+        <div class="section-block rule-top" id="about-curiosity">
+          <h2 id="about-curiosity-heading"></h2>
+          <p class="about-section-intro" id="about-curiosity-intro"></p>
+          <div class="curiosity-grid" id="about-curiosity-grid"></div>
+        </div>
       </section>
 
       <!-- ===================== CONTACT ===================== -->
@@ -315,9 +327,9 @@
       <p id="footer-updated"></p>
     </footer>
 
-    <script src="js/content.js?v=creative-space-grid"></script>
+    <script src="js/content.js?v=about-portfolio"></script>
     <script src="js/icons.js?v=dev"></script>
-    <script src="js/site.js?v=creative-space-grid"></script>
+    <script src="js/site.js?v=about-portfolio"></script>
     <script src="js/experiment.js?v=dev"></script>
   </body>
 </html>

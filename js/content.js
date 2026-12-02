@@ -522,117 +522,146 @@ window.siteContent = {
   },
 
   about: {
-    title: "About",
-    bio: "I hold an Honours Bachelor of Science in Psychology and Biology at the University of Toronto, alongside the CFA Level I curriculum. That combination is deliberate: psychology gives me a working model of why people decide the way they do, biology trained me to treat every claim as a hypothesis to test, and the CFA program keeps that thinking anchored to how markets and companies actually behave. I'm most interested in the space where those three things meet - consumer behaviour, brand strategy, and the research underneath it all.",
-    education: {
-      heading: "Education",
-      entries: [
+    title: "Understanding people. Connecting ideas.",
+    bio: [
+      "I'm interested in how people think, make decisions, and interact with the world around them - and what those behaviours reveal about businesses, markets, and society.",
+      "Psychology and biology gave me complementary ways to understand people and the systems that shape them. That foundation led me into consumer behaviour research, market analysis, and communications, where I explore how perception, identity, and technology influence decisions.",
+      "I enjoy translating research into insights that matter beyond the academic setting. I'm now especially curious about how behavioural thinking can inform business strategy, financial markets, and investment decisions.",
+    ],
+    foundation: {
+      heading: "The foundation",
+      intro:
+        "Studying psychology and biology taught me to look at behaviour from both sides: the people making decisions and the environments and systems influencing them. Courses in judgment and decision-making, social psychology, statistics, cognitive neuroscience, and psychology of money helped connect that perspective to business and finance.",
+      credentials: [
         {
-          title: "Honours Bachelor of Science - Psychology & Biology",
-          meta: "September 2022 - May 2026",
-          org: "University of Toronto",
-          paragraphs: ["High distinction · Dean's List, 2023-2026."],
-          coursework:
-            "Relevant coursework: statistics, judgment & decision-making, behaviour modification, psychology & money, social psychology, business, advanced research methods, psychology of prejudice, cognitive neuroscience.",
+          label: "Education",
+          value: "Honours BSc, Psychology & Biology",
+          detail: "University of Toronto",
         },
         {
-          title: "CFA Level I Candidate",
-          meta: "February 2027 Exam",
-          org: "CFA Institute",
+          label: "Distinction",
+          value: "High Distinction",
+          detail: "Dean's List, 2023-2026",
+        },
+        {
+          label: "In progress",
+          value: "CFA Level I Candidate",
+          detail: "February 2027 exam",
         },
       ],
     },
     experience: {
-      heading: "Experience",
-      entries: [
+      heading: "Where I've explored",
+      intro:
+        "Different settings have strengthened the same habit: start with evidence, look for the human story, and make the result useful to someone else.",
+      chapters: [
         {
-          title: "Research Assistant, Consumer Behaviour and Psychology",
-          meta: "Sept 2025 - May 2026",
-          org: "University of Toronto · Supervised by Dr. Pankaj Aggarwal",
-          paragraphs: [
-            "Synthesized 220+ articles on consumer judgment and brand anthropomorphism, and co-authored a research manuscript and grant proposal.",
-          ],
+          number: "01",
+          label: "Consumer behaviour & market research",
+          title: "From perception to marketplace insight",
+          role: "Research Assistant · Rotman School of Management, UofT",
+          description:
+            "I explored how people interpret brands, technology, and marketplace experiences. Reviewing more than 220 academic articles helped me shape research narratives, business implications, and a grant proposal on authenticity and moral meaning in consumption.",
+          themes: ["AI & consumer perception", "Brand identity", "Counterfeit consumption"],
         },
         {
-          title:
-            "Research Assistant, Therapeutic Interventions for Psychosis Laboratory",
-          meta: "May - Aug 2025",
-          org: "University of Toronto",
-          paragraphs: [
-            "Collected behavioural and cognitive data from participants using validated clinical assessments. Managed data entry, participant interaction, and debriefing in compliance with TCPS 2: CORE 2022, Good Clinical Practice, and Responsible Conduct of Research protocols.",
-          ],
+          number: "02",
+          label: "Research & scientific inquiry",
+          title: "Learning to ask careful questions",
+          role: "Clinical psychology, molecular diagnostics & ecology",
+          description:
+            "Across psychosis research, molecular diagnostics, and ecology, I developed an appreciation for structured inquiry, research integrity, and evidence-based thinking - from behavioural assessments to computational approaches to scientific data.",
+          themes: ["Clinical research", "Molecular diagnostics", "Ecology & data"],
+        },
+        {
+          number: "03",
+          label: "Leadership, communication & storytelling",
+          title: "Making complex ideas matter to people",
+          role: "SYNAPSE UofT · Psychological Health Society",
+          description:
+            "As Vice President of Communications at SYNAPSE UofT and Vice President of Marketing at the Psychological Health Society, I led a 15-person communications team and contributed to 20+ campaigns. I learned to think about communication not just as presenting information, but as making it meaningful and engaging to the people receiving it.",
+          themes: ["Team leadership", "Campaign strategy", "Accessible storytelling"],
         },
       ],
     },
     skills: {
-      heading: "Skills",
+      heading: "What I bring",
+      intro:
+        "I connect research discipline with commercial curiosity, then shape what I find into clear, actionable communication.",
       categories: [
         {
-          name: "Consumer insights",
+          name: "Research & behavioural insights",
           tags: [
-            "Consumer behavior analysis",
+            "Consumer psychology",
+            "Research synthesis",
             "Qualitative & quantitative research",
-            "Customer journey mapping",
-            "Questionnaire design",
-            "Survey design",
+            "Survey and questionnaire design",
+            "Behavioural research methods",
           ],
         },
         {
-          name: "Data & quantitative",
+          name: "Business & quantitative analysis",
           tags: [
+            "Market analysis",
             "Statistical analysis",
             "Econometrics",
             "Quantitative reasoning",
+            "Customer journey mapping",
           ],
         },
         {
-          name: "Strategy & communication",
+          name: "Communication & strategy",
           tags: [
-            "Client-ready presentations",
-            "Research summaries",
-            "Campaign & content strategy",
+            "Research narratives",
+            "Business implications",
+            "Campaign and content strategy",
+            "Brand voice",
+            "Presentations",
           ],
         },
         {
-          name: "Tools",
+          name: "Technical & research tools",
           tags: [
             "Generative AI",
             "Tableau / Power BI",
             "SQL",
             "Excel",
             "Python",
-          ],
-        },
-        {
-          name: "Ethics & compliance",
-          tags: [
+            "Research protocols",
             "TCPS 2: CORE 2022",
-            "Good Clinical Practice (GCP)",
-            "Responsible Conduct of Research (RCR)",
           ],
         },
       ],
-      interests:
-        "behavioural finance, nudges, consumer psychology, market research, judgment and decision-making, marketing, behavioural research methods, biases and heuristics.",
     },
-    leadership: {
-      heading: "Leadership & extracurriculars",
-      entries: [
+    curiosity: {
+      heading: "What I'm curious about",
+      intro:
+        "I'm drawn to the intersection of psychology, business, and economics - and to how human behaviour shapes the decisions made within each.",
+      topics: [
         {
-          title: "Vice President of Communications, SYNAPSE UofT",
-          meta: "Sept 2023 - May 2026",
-          org: "University of Toronto",
-          paragraphs: [
-            "Led a communications team applying behavioural principles to make neuroscience accessible to a broad student audience.",
-          ],
+          name: "Consumer psychology",
+          question:
+            "How do perception, identity, and social influence shape what people buy and the brands they trust?",
         },
         {
-          title: "Director of Marketing, Psychological Health Society",
-          meta: "Sept 2023 - May 2026",
-          org: "University of Toronto",
-          paragraphs: [
-            "Built social campaigns that used behavioural insight to promote mental health awareness and encourage positive habits.",
-          ],
+          name: "Behavioural finance",
+          question:
+            "How do biases, heuristics, and emotion influence financial decisions and market behaviour?",
+        },
+        {
+          name: "Markets & strategy",
+          question:
+            "How do consumer insight, positioning, and pricing shape competition and demand?",
+        },
+        {
+          name: "Technology & decision-making",
+          question:
+            "How does interacting with AI change our perceptions of trust, competence, and control?",
+        },
+        {
+          name: "Behavioural economics",
+          question:
+            "How can a better understanding of behaviour improve the way products, services, and decisions are designed?",
         },
       ],
     },
