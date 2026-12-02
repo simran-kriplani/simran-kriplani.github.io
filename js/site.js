@@ -502,18 +502,28 @@
   function renderAbout() {
     var about = content.about;
     setText("about-title", about.title);
-    about.bio.forEach(function (paragraph) {
-      byId("about-bio").appendChild(el("p", null, paragraph));
-    });
+    setText("about-bio", about.bio);
 
     setText("about-foundation-heading", about.foundation.heading);
-    setText("about-foundation-intro", about.foundation.intro);
     var credentials = byId("about-credentials");
     about.foundation.credentials.forEach(function (credential) {
       var item = el("div", "credential");
-      item.appendChild(el("span", "credential-label", credential.label));
-      item.appendChild(el("strong", null, credential.value));
-      item.appendChild(el("span", "credential-detail", credential.detail));
+      var icon = el("span", "credential-icon");
+      icon.appendChild(svgIcon(icons.fact[credential.icon]));
+      item.appendChild(icon);
+
+      var content = el("div", "credential-content");
+      content.appendChild(
+        el("span", "credential-label", credential.label),
+      );
+      content.appendChild(el("strong", null, credential.value));
+      content.appendChild(el("span", "credential-detail", credential.detail));
+      if (credential.distinctions) {
+        var distinctions = el("div", "credential-distinctions");
+        appendTags(distinctions, credential.distinctions);
+        content.appendChild(distinctions);
+      }
+      item.appendChild(content);
       credentials.appendChild(item);
     });
 
@@ -542,12 +552,20 @@
 
     var skills = about.skills;
     setText("about-skills-heading", skills.heading);
-    setText("about-skills-intro", skills.intro);
     var grid = byId("skills-full-grid");
-    skills.categories.forEach(function (category) {
+    skills.categories.forEach(function (category, index) {
       var column = el("article", "capability");
+      var header = el("div", "capability-header");
+      var icon = el("span", "capability-icon");
+      icon.setAttribute("aria-hidden", "true");
+      icon.appendChild(svgIcon(icons.skill[category.icon]));
+      header.appendChild(icon);
+      header.appendChild(
+        el("span", "capability-number", "0" + (index + 1)),
+      );
+      column.appendChild(header);
       column.appendChild(el("h3", null, category.name));
-      var tags = el("div");
+      var tags = el("div", "capability-tags");
       appendTags(tags, category.tags);
       column.appendChild(tags);
       grid.appendChild(column);
@@ -556,10 +574,66 @@
     setText("about-curiosity-heading", about.curiosity.heading);
     setText("about-curiosity-intro", about.curiosity.intro);
     var curiosityGrid = byId("about-curiosity-grid");
-    about.curiosity.topics.forEach(function (topic) {
+    about.curiosity.topics.forEach(function (topic, index) {
       var card = el("article", "curiosity-card");
-      card.appendChild(el("h3", null, topic.name));
-      card.appendChild(el("p", null, topic.question));
+      var questionId = "curiosity-question-" + (index + 1);
+      var button = el("button", "curiosity-topic");
+      button.type = "button";
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-controls", questionId);
+      button.appendChild(el("span", "curiosity-topic-name", topic.name));
+      button.appendChild(
+        el("span", "curiosity-indicator", "+"),
+      );
+
+      var question = el("p", "curiosity-question", topic.question);
+      question.id = questionId;
+      question.setAttribute("aria-hidden", "true");
+
+      var pinned = false;
+      function setExpanded(expanded) {
+        card.classList.toggle("is-open", expanded);
+        button.setAttribute("aria-expanded", String(expanded));
+        if (expanded) {
+          button.setAttribute("aria-describedby", questionId);
+        } else {
+          button.removeAttribute("aria-describedby");
+        }
+        question.setAttribute("aria-hidden", String(!expanded));
+        card.querySelector(".curiosity-indicator").textContent = expanded
+          ? "\u2212"
+          : "+";
+      }
+
+      button.addEventListener("pointerenter", function (event) {
+        if (event.pointerType !== "touch") setExpanded(true);
+      });
+      button.addEventListener("pointerleave", function (event) {
+        if (
+          event.pointerType !== "touch" &&
+          !pinned &&
+          !button.matches(":focus-visible")
+        ) {
+          setExpanded(false);
+        }
+      });
+      button.addEventListener("focus", function () {
+        if (button.matches(":focus-visible")) setExpanded(true);
+      });
+      button.addEventListener("blur", function () {
+        if (!pinned && !button.matches(":hover")) setExpanded(false);
+      });
+      button.addEventListener("click", function () {
+        pinned = !pinned;
+        setExpanded(
+          pinned ||
+            button.matches(":hover") ||
+            button.matches(":focus-visible"),
+        );
+      });
+
+      card.appendChild(button);
+      card.appendChild(question);
       curiosityGrid.appendChild(card);
     });
   }

@@ -522,29 +522,21 @@ window.siteContent = {
   },
 
   about: {
-    title: "Understanding people. Connecting ideas.",
-    bio: [
-      "I'm interested in how people think, make decisions, and interact with the world around them - and what those behaviours reveal about businesses, markets, and society.",
-      "Psychology and biology gave me complementary ways to understand people and the systems that shape them. That foundation led me into consumer behaviour research, market analysis, and communications, where I explore how perception, identity, and technology influence decisions.",
-      "I enjoy translating research into insights that matter beyond the academic setting. I'm now especially curious about how behavioural thinking can inform business strategy, financial markets, and investment decisions.",
-    ],
+    title: "About",
+    bio: "I hold an Honours Bachelor of Science in Psychology and Biology at the University of Toronto, alongside the CFA Level I curriculum. That combination is deliberate: psychology gives me a working model of why people decide the way they do, biology trained me to treat every claim as a hypothesis to test, and the CFA program keeps that thinking anchored to how markets and companies actually behave. I'm most interested in the space where those three things meet - consumer behaviour, brand strategy, and the research underneath it all.",
     foundation: {
       heading: "The foundation",
-      intro:
-        "Studying psychology and biology taught me to look at behaviour from both sides: the people making decisions and the environments and systems influencing them. Courses in judgment and decision-making, social psychology, statistics, cognitive neuroscience, and psychology of money helped connect that perspective to business and finance.",
       credentials: [
         {
-          label: "Education",
-          value: "Honours BSc, Psychology & Biology",
-          detail: "University of Toronto",
+          icon: "education",
+          label: "University of Toronto",
+          value: "Honours Bachelor of Science",
+          detail: "Psychology & Biology",
+          distinctions: ["High Distinction", "Dean's List · 2023-2026"],
         },
         {
-          label: "Distinction",
-          value: "High Distinction",
-          detail: "Dean's List, 2023-2026",
-        },
-        {
-          label: "In progress",
+          icon: "credential",
+          label: "CFA Institute",
           value: "CFA Level I Candidate",
           detail: "February 2027 exam",
         },
@@ -586,10 +578,9 @@ window.siteContent = {
     },
     skills: {
       heading: "What I bring",
-      intro:
-        "I connect research discipline with commercial curiosity, then shape what I find into clear, actionable communication.",
       categories: [
         {
+          icon: "research",
           name: "Research & behavioural insights",
           tags: [
             "Consumer psychology",
@@ -600,6 +591,7 @@ window.siteContent = {
           ],
         },
         {
+          icon: "data",
           name: "Business & quantitative analysis",
           tags: [
             "Market analysis",
@@ -610,6 +602,7 @@ window.siteContent = {
           ],
         },
         {
+          icon: "narrative",
           name: "Communication & strategy",
           tags: [
             "Research narratives",
@@ -620,6 +613,7 @@ window.siteContent = {
           ],
         },
         {
+          icon: "ai",
           name: "Technical & research tools",
           tags: [
             "Generative AI",
