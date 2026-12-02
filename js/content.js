@@ -629,8 +629,6 @@ window.siteContent = {
     },
     curiosity: {
       heading: "What I'm curious about",
-      intro:
-        "I'm drawn to the intersection of psychology, business, and economics - and to how human behaviour shapes the decisions made within each.",
       topics: [
         {
           name: "Consumer psychology",

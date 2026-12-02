@@ -572,37 +572,31 @@
     });
 
     setText("about-curiosity-heading", about.curiosity.heading);
-    setText("about-curiosity-intro", about.curiosity.intro);
     var curiosityGrid = byId("about-curiosity-grid");
-    about.curiosity.topics.forEach(function (topic, index) {
+    about.curiosity.topics.forEach(function (topic) {
       var card = el("article", "curiosity-card");
-      var questionId = "curiosity-question-" + (index + 1);
       var button = el("button", "curiosity-topic");
       button.type = "button";
-      button.setAttribute("aria-expanded", "false");
-      button.setAttribute("aria-controls", questionId);
-      button.appendChild(el("span", "curiosity-topic-name", topic.name));
-      button.appendChild(
-        el("span", "curiosity-indicator", "+"),
-      );
-
-      var question = el("p", "curiosity-question", topic.question);
-      question.id = questionId;
+      button.setAttribute("aria-label", topic.name);
+      var name = el("span", "curiosity-topic-name", topic.name);
+      var question = el("span", "curiosity-topic-question", topic.question);
+      var indicator = el("span", "curiosity-indicator", "+");
+      indicator.setAttribute("aria-hidden", "true");
       question.setAttribute("aria-hidden", "true");
+      button.appendChild(name);
+      button.appendChild(question);
+      button.appendChild(indicator);
 
       var pinned = false;
       function setExpanded(expanded) {
         card.classList.toggle("is-open", expanded);
-        button.setAttribute("aria-expanded", String(expanded));
-        if (expanded) {
-          button.setAttribute("aria-describedby", questionId);
-        } else {
-          button.removeAttribute("aria-describedby");
-        }
+        button.setAttribute(
+          "aria-label",
+          expanded ? topic.question : topic.name,
+        );
+        name.setAttribute("aria-hidden", String(expanded));
         question.setAttribute("aria-hidden", String(!expanded));
-        card.querySelector(".curiosity-indicator").textContent = expanded
-          ? "\u2212"
-          : "+";
+        indicator.textContent = expanded ? "\u2212" : "+";
       }
 
       button.addEventListener("pointerenter", function (event) {
@@ -627,13 +621,13 @@
         pinned = !pinned;
         setExpanded(
           pinned ||
-            button.matches(":hover") ||
+            (matchMedia("(hover: hover)").matches &&
+              button.matches(":hover")) ||
             button.matches(":focus-visible"),
         );
       });
 
       card.appendChild(button);
-      card.appendChild(question);
       curiosityGrid.appendChild(card);
     });
   }

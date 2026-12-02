@@ -1609,12 +1609,12 @@ details[open] .case-toggle::before {
   min-width: 0;
 }
 .curiosity-topic {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
   gap: 1rem;
   width: 100%;
-  min-height: 4.5rem;
+  min-height: 6rem;
   padding: 1rem 1.2rem;
   border: 1px solid var(--olive);
   border-radius: 3px;
@@ -1629,54 +1629,59 @@ details[open] .case-toggle::before {
     border-color 0.2s ease,
     transform 0.2s ease;
 }
-.curiosity-topic:hover,
-.curiosity-topic[aria-expanded="true"] {
-  border-color: var(--olive-deep);
-  background: var(--olive-deep);
-}
 .curiosity-topic:hover {
   transform: translateY(-2px);
+}
+.curiosity-topic-name,
+.curiosity-topic-question {
+  grid-column: 1;
+  grid-row: 1;
+  padding-right: 0.2rem;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0s linear 0.2s;
 }
 .curiosity-topic-name {
   font-family: var(--font-serif);
   font-size: 1.15rem;
   font-weight: 500;
+  opacity: 1;
+  visibility: visible;
+}
+.curiosity-topic-question {
+  font-size: 0.94rem;
+  font-weight: 400;
+  line-height: 1.45;
+  opacity: 0;
+  transform: translateY(4px);
+  visibility: hidden;
+}
+.curiosity-card.is-open .curiosity-topic {
+  border-color: var(--olive);
+  background: var(--bg);
+  color: var(--olive);
+}
+.curiosity-card.is-open .curiosity-topic-name {
+  opacity: 0;
+  transform: translateY(-4px);
+  visibility: hidden;
+}
+.curiosity-card.is-open .curiosity-topic-question {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0s;
 }
 .curiosity-indicator {
+  grid-column: 2;
+  grid-row: 1;
   flex: 0 0 auto;
   font-size: 1.3rem;
   line-height: 1;
-}
-.curiosity-question {
-  max-height: 0;
-  overflow: hidden;
-  margin: 0;
-  padding: 0 1.2rem;
-  border: 1px solid transparent;
-  border-top: 0;
-  color: var(--ink-soft);
-  font-size: 0.94rem;
-  max-width: 55ch;
-  opacity: 0;
-  visibility: hidden;
-  transition:
-    max-height 0.25s ease,
-    opacity 0.2s ease,
-    padding 0.25s ease,
-    visibility 0s linear 0.25s;
-}
-.curiosity-card.is-open .curiosity-question {
-  max-height: 12rem;
-  padding: 0.9rem 1.2rem;
-  border-color: var(--rule);
-  background: var(--bg);
-  opacity: 1;
-  visibility: visible;
-  transition:
-    max-height 0.25s ease,
-    opacity 0.2s ease,
-    padding 0.25s ease,
-    visibility 0s;
 }
 @media (max-width: 700px) {
   .credentials-strip {
