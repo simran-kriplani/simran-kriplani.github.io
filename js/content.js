@@ -522,17 +522,17 @@ window.siteContent = {
   },
 
   about: {
-    title: "About",
-    bio: "I hold an Honours Bachelor of Science in Psychology and Biology at the University of Toronto, alongside the CFA Level I curriculum. That combination is deliberate: psychology gives me a working model of why people decide the way they do, biology trained me to treat every claim as a hypothesis to test, and the CFA program keeps that thinking anchored to how markets and companies actually behave. I'm most interested in the space where those three things meet - consumer behaviour, brand strategy, and the research underneath it all.",
+    title: "About Me",
+    bio: "I hold an Honours Bachelor of Science in Psychology and Biology at the University of Toronto, alongside the CFA Level I curriculum. That combination is deliberate: psychology gives me a working model of why people decide the way they do, biology trained me to treat every claim as a hypothesis to test, and the CFA program keeps that thinking anchored to how markets and companies actually behave. I'm most interested in the space where those three things meet - consumer behaviour, business and brand strategy, and the research underneath it all.",
     foundation: {
-      heading: "The foundation",
+      heading: "I'm curious about how people think, make decisions, and interact with the world around them - and what those behaviours reveal about businesses, markets, and society.",
       credentials: [
         {
           icon: "education",
           label: "University of Toronto",
           value: "Honours Bachelor of Science",
           detail: "Psychology & Biology",
-          distinctions: ["High Distinction", "Dean's List · 2023-2026"],
+          distinctions: ["High Distinction", "Dean's List"],
         },
         {
           icon: "credential",
@@ -544,35 +544,35 @@ window.siteContent = {
     },
     experience: {
       heading: "Where I've explored",
-      intro:
-        "Different settings have strengthened the same habit: start with evidence, look for the human story, and make the result useful to someone else.",
       chapters: [
         {
           number: "01",
-          label: "Consumer behaviour & market research",
-          title: "From perception to marketplace insight",
-          role: "Research Assistant · Rotman School of Management, UofT",
-          description:
-            "I explored how people interpret brands, technology, and marketplace experiences. Reviewing more than 220 academic articles helped me shape research narratives, business implications, and a grant proposal on authenticity and moral meaning in consumption.",
-          themes: ["AI & consumer perception", "Brand identity", "Counterfeit consumption"],
+          label: "Rotman School of Management, UofT",
+          title: "Consumer behaviour & market research",
+          role: "Research Assistant · Dr. Pankaj Aggarwal",
+          description: [
+            "Dr. Aggarwal's research explores consumer-brand relationships and the metaphor of brands-as-people. I contributed to projects examining consumer judgment and decision-making, particularly AI role framing, brand anthropomorphism, and counterfeit consumption. My work spanned the research process, from theory development and literature synthesis to grant writing and manuscript preparation, exploring how people navigate trust, control, and agency.",
+            "This experience sharpened two things I keep coming back to: how quickly people form intuitive, often irrational judgments, and how satisfying it is to turn a scattered pile of studies into one clear argument.",
+          ],
+          themes: ["AI & consumer perception", "Brand anthropomorphism", "Literature review & Grant Proposals"],
         },
         {
           number: "02",
-          label: "Research & scientific inquiry",
-          title: "Learning to ask careful questions",
-          role: "Clinical psychology, molecular diagnostics & ecology",
+          label: "UofT Psychosis Laboratory · Serum Institute of India",
+          title: "Research & scientific inquiry",
+          role: "Research Assistant",
           description:
-            "Across psychosis research, molecular diagnostics, and ecology, I developed an appreciation for structured inquiry, research integrity, and evidence-based thinking - from behavioural assessments to computational approaches to scientific data.",
-          themes: ["Clinical research", "Molecular diagnostics", "Ecology & data"],
+            "Research experiences in both clinical and laboratory settings gave me an appreciation for structured inquiry, research integrity, and evidence-based thinking - principles I continue to carry into my approach to behavioural research and understanding human decision-making.",
+          themes: ["Research ethics", "Diagnostics", "Data Collection & Analysis"],
         },
         {
           number: "03",
-          label: "Leadership, communication & storytelling",
-          title: "Making complex ideas matter to people",
-          role: "SYNAPSE UofT · Psychological Health Society",
+          label: "SYNAPSE UofT & Psychological Health Society",
+          title: "Leadership, communication, & storytelling",
+          role: "Vice President of Communications & Marketing",
           description:
-            "As Vice President of Communications at SYNAPSE UofT and Vice President of Marketing at the Psychological Health Society, I led a 15-person communications team and contributed to 20+ campaigns. I learned to think about communication not just as presenting information, but as making it meaningful and engaging to the people receiving it.",
-          themes: ["Team leadership", "Campaign strategy", "Accessible storytelling"],
+            "In these roles, I led a 15-person communications team that planned and executed 20+ campaigns across Instagram, X, and Facebook, making neuroscience and psychology accessible to a diverse student audience. Developing a consistent content strategy and brand voice, our team fostered an inclusive community and grew engagement by 50%.",
+          themes: ["Student leadership", "Social Media & Marketing", "Scientific communication & storytelling"],
         },
       ],
     },
@@ -628,7 +628,7 @@ window.siteContent = {
       ],
     },
     curiosity: {
-      heading: "What I'm curious about",
+      heading: "What keeps me curious",
       topics: [
         {
           name: "Consumer psychology",

@@ -541,7 +541,12 @@
       body.appendChild(el("p", "journey-label", chapter.label));
       body.appendChild(el("h3", null, chapter.title));
       body.appendChild(el("p", "journey-role", chapter.role));
-      body.appendChild(el("p", "journey-description", chapter.description));
+      var description = Array.isArray(chapter.description)
+        ? chapter.description
+        : [chapter.description];
+      description.forEach(function (paragraph) {
+        body.appendChild(el("p", "journey-description", paragraph));
+      });
       var themes = el("div", "journey-themes");
       appendTags(themes, chapter.themes);
       body.appendChild(themes);

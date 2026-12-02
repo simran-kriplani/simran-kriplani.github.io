@@ -27,6 +27,21 @@
   --tone-about: #f2e1cf; /* About section panel background */
   --tone-contact: #e9dcc9; /* Contact section panel background */
 
+  /* Skills preview cards */
+  --skill-card-border: rgba(41, 42, 34, 0.14);
+  --skill-card-shadow: rgba(33, 28, 20, 0.09);
+  --skill-card-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.68),
+    rgba(240, 236, 228, 0.55)
+  );
+  --skill-card-glow: rgba(132, 115, 95, 0.18);
+  --skill-card-hover-shadow: 0 18px 34px rgba(42, 35, 27, 0.12);
+  --skill-card-hover-border: rgba(70, 92, 71, 0.38);
+  --skill-icon-bg: rgba(255, 255, 255, 0.7);
+  --skill-icon-border: rgba(84, 83, 74, 0.14);
+  --skill-icon-hover-bg: rgba(255, 255, 255, 0.9);
+
   /* Type styles */
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
