@@ -490,10 +490,10 @@ section[data-page="contact"] {
 .featured {
   background: linear-gradient(
     180deg,
-    rgba(234, 227, 208, 0.72),
-    rgba(234, 227, 208, 0.32)
+    var(--bg-alt),
+    var(--bg)
   );
-  border: 1px solid rgba(179, 154, 122, 0.6);
+  border: 1px solid var(--rule);
   border-radius: 0.9rem;
   padding: 1.2rem 1.2rem 0.3rem;
 }
@@ -1494,6 +1494,13 @@ details[open] .case-toggle::before {
   max-width: 70ch;
   color: var(--ink-soft);
   margin-bottom: 0.9rem;
+}
+.journey-read-more a {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.journey-read-more {
+  font-size: 0.88em;
 }
 .journey-themes .tag {
   margin-bottom: 0;

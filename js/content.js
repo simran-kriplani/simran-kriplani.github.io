@@ -554,6 +554,20 @@ window.siteContent = {
             "Dr. Aggarwal's research explores consumer-brand relationships and the metaphor of brands-as-people. I contributed to projects examining consumer judgment and decision-making, particularly AI role framing, brand anthropomorphism, and counterfeit consumption. My work spanned the research process, from theory development and literature synthesis to grant writing and manuscript preparation, exploring how people navigate trust, control, and agency.",
             "This experience sharpened two things I keep coming back to: how quickly people form intuitive, often irrational judgments, and how satisfying it is to turn a scattered pile of studies into one clear argument.",
           ],
+          readMore: [
+            {
+              label: "Who's Really in Charge?",
+              href: "case-studies/brand-anthropomorphism.html",
+            },
+            {
+              label: "The Anatomy of a Fake",
+              href: "case-studies/counterfeits.html",
+            },
+            {
+              label: "Streaks, Beliefs, and Chip the Coin",
+              href: "blog-posts/gambling-fallacy.html",
+            },
+          ],
           themes: ["AI & consumer perception", "Brand anthropomorphism", "Literature review & Grant Proposals"],
         },
         {
@@ -584,7 +598,7 @@ window.siteContent = {
           name: "Research & behavioural insights",
           tags: [
             "Consumer psychology",
-            "Research synthesis",
+            "Literature synthesis",
             "Qualitative & quantitative research",
             "Survey and questionnaire design",
             "Behavioural research methods",
@@ -599,17 +613,20 @@ window.siteContent = {
             "Econometrics",
             "Quantitative reasoning",
             "Customer journey mapping",
+            "Data Visualization",
           ],
         },
         {
           icon: "narrative",
-          name: "Communication & strategy",
+          name: "Communication & Storytelling",
           tags: [
             "Research narratives",
             "Business implications",
             "Campaign and content strategy",
             "Brand voice",
             "Presentations",
+            "Strategic writing",
+            "Web design",
           ],
         },
         {
@@ -617,12 +634,10 @@ window.siteContent = {
           name: "Technical & research tools",
           tags: [
             "Generative AI",
-            "Tableau / Power BI",
             "SQL",
             "Excel",
             "Python",
-            "Research protocols",
-            "TCPS 2: CORE 2022",
+            "Research ethics",
           ],
         },
       ],
@@ -653,7 +668,12 @@ window.siteContent = {
         {
           name: "Behavioural economics",
           question:
-            "How can a better understanding of behaviour improve the way products, services, and decisions are designed?",
+            "How can a better understanding of behaviour improve the way products and services are designed?",
+        },
+        {
+          name: "Behavioural Public Policy",
+          question:
+            "How can insights into human behaviour inform policy-making, institutional design, and interventions to improve societal outcomes?",
         },
       ],
     },

@@ -547,6 +547,19 @@
       description.forEach(function (paragraph) {
         body.appendChild(el("p", "journey-description", paragraph));
       });
+      if (chapter.readMore && chapter.readMore.length) {
+        var readMore = el("p", "journey-description journey-read-more");
+        var emphasis = el("em");
+        emphasis.appendChild(document.createTextNode("Read more from this research: "));
+        chapter.readMore.forEach(function (item, index) {
+          if (index) emphasis.appendChild(document.createTextNode(" · "));
+          var anchor = el("a", null, item.label + " →");
+          anchor.href = item.href;
+          emphasis.appendChild(anchor);
+        });
+        readMore.appendChild(emphasis);
+        body.appendChild(readMore);
+      }
       var themes = el("div", "journey-themes");
       appendTags(themes, chapter.themes);
       body.appendChild(themes);
